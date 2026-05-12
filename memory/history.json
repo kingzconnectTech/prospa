@@ -1,0 +1,26 @@
+[
+  {
+    "role": "user",
+    "content": "Hey,"
+  },
+  {
+    "role": "assistant",
+    "content": "{\n  \"action\": \"chat\",\n  \"parameters\": {},\n  \"response\": \"\",\n  \"code\": \"\"\n}"
+  },
+  {
+    "role": "user",
+    "content": "Hey,"
+  },
+  {
+    "role": "assistant",
+    "content": "{\n  \"action\": \"chat\",\n  \"parameters\": {},\n  \"response\": \"\",\n  \"code\": \"\"\n}"
+  },
+  {
+    "role": "user",
+    "content": "Voice commands for assistant"
+  },
+  {
+    "role": "assistant",
+    "content": "{\n  \"action\": \"list_dir\",\n  \"parameters\": {\n    \"path\": \"C:\\\\Users\\\\prosp\\\\Desktop\"\n  },\n  \"response\": \"Available voice commands: open_app, close_app, shutdown_pc, restart_pc, get_time, get_system_info, get_battery_info, open_url, generate_code, create_project, refactor_code, debug_code, explain_code, run_script, create_file, create_folder, read_file, update_file, append_to_file, delete_file\",\n  \"code\": \"\"\n}"
+  }
+]

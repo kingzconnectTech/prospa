@@ -1,0 +1,23 @@
+# PROSPA — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── AI / Voice ────────────────────────────────────────────
+faster-whisper>=1.0.0        # Local Whisper STT (CPU/GPU)
+pyaudio>=0.2.14              # Microphone capture
+
+# TTS (choose one or both)
+pyttsx3>=2.90                # Offline TTS (no internet needed)
+edge-tts>=6.1.9            # Online TTS — higher quality (uncomment if desired)
+
+# ── Ollama / HTTP ─────────────────────────────────────────
+requests>=2.31.0
+
+# ── System utilities ──────────────────────────────────────
+psutil>=5.9.8                # CPU, RAM, process management
+
+# ── Optional (for edge-tts audio playback) ───────────────
+ pydub>=0.25.1
+#ffmpeg must be installed system-wide for edge-tts
+
+# ── Dev / testing ─────────────────────────────────────────
+ pytest>=8.0
